@@ -47,7 +47,7 @@ In dieser Lerneinheit lernen Sie die wichtigsten Werkzeuge des Malerhandwerks ke
 
 <center>
 
-![Malerwerkzeug](assets/images/malerrollen_fensterbrett.jpg "[_Quelle: Pixabay, stux_](https://pixabay.com/photos/renovate-painting-work-painting-1186334/)")
+![Farbeimer mit gelbem Deckel, Malerband und Malerwerkzeug in einem Raum während Renovierungsarbeiten.](assets/images/malerrollen_fensterbrett.jpg "Malerwerkzeug und Farbeimer bei Renovierungsarbeiten in einem Innenraum. Bild von [stux via Pixabay](https://pixabay.com/photos/renovate-painting-work-painting-1186334/), Pixabay Content License, veröffentlicht am 9. Februar 2016.")
 
 </center>
 
@@ -444,6 +444,6 @@ Alle Werkzeuggruppen auf einen Blick — als Schnellreferenz.
 
 <center>
 
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")<!-- style="max-width: 400px; width: 100%" -->
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")<!-- style="max-width: 400px; width: 100%" -->
 
 </center>
